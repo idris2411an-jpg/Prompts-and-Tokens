@@ -1,0 +1,2 @@
+export class AppError extends Error {constructor(public status:number,message:string,public code='REQUEST_FAILED'){super(message);this.name='AppError';}}
+export function safeError(error:unknown):{status:number;message:string;code:string}{return error instanceof AppError?{status:error.status,message:error.message,code:error.code}:{status:500,message:'The operation failed. Check the local server log and retry.',code:'INTERNAL_ERROR'};}

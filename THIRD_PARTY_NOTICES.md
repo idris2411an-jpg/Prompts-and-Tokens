@@ -1,0 +1,3 @@
+# Third-party software
+
+This standalone distribution includes project-authored TypeScript, generated JavaScript, browser JavaScript, CSS and SVG. It uses built-in Node.js APIs and the user's browser; no third-party library files, font files or node_modules are bundled. Node.js is installed separately under its applicable license. The optional Next.js stack dependencies listed in package.json are installed separately and retain their original licenses. Review their licenses and advisories before distribution/deployment. The catalog references third-party product names only to identify tools and source documentation; no endorsement is implied.

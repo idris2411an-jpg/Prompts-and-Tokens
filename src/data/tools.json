@@ -1,0 +1,479 @@
+[
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "kind": "AI assistant",
+    "url": "https://chatgpt.com/",
+    "description": "Conversation, writing, learning, coding, and research workflows.",
+    "categories": [
+      "Content writing",
+      "Coding",
+      "Education",
+      "Business",
+      "Data analysis"
+    ],
+    "features": [
+      "writing",
+      "coding",
+      "learning",
+      "analysis",
+      "images",
+      "research"
+    ],
+    "free": true,
+    "local": false,
+    "experience": "beginner",
+    "pricing": "Free/local option; paid services may apply",
+    "advantages": [
+      "Fits writing, coding workflows",
+      "Purpose-built interface"
+    ],
+    "limitations": [
+      "Review output and permissions",
+      "Cloud service; review privacy and plan limits"
+    ],
+    "sources": [
+      "https://chatgpt.com/overview/"
+    ],
+    "lastVerified": "2026-12-26",
+    "speedEvidence": null,
+    "qualityEvidence": null
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "kind": "AI assistant",
+    "url": "https://claude.com/",
+    "description": "Drafting, document analysis, coding, and work tasks.",
+    "categories": [
+      "Content writing",
+      "Coding",
+      "Business",
+      "Academic research"
+    ],
+    "features": [
+      "writing",
+      "coding",
+      "analysis",
+      "documents"
+    ],
+    "free": null,
+    "local": false,
+    "experience": "beginner",
+    "pricing": "Check current plans",
+    "advantages": [
+      "Fits writing, coding workflows",
+      "Purpose-built interface"
+    ],
+    "limitations": [
+      "Review output and permissions",
+      "Cloud service; review privacy and plan limits"
+    ],
+    "sources": [
+      "https://claude.com/product/overview"
+    ],
+    "lastVerified": "2026-12-26",
+    "speedEvidence": null,
+    "qualityEvidence": null
+  },
+  {
+    "id": "gemini",
+    "name": "Gemini",
+    "kind": "AI assistant",
+    "url": "https://gemini.google/",
+    "description": "Multimodal questions, creative work, learning, and research.",
+    "categories": [
+      "Education",
+      "Academic research",
+      "Content writing",
+      "Coding"
+    ],
+    "features": [
+      "writing",
+      "coding",
+      "learning",
+      "images",
+      "research"
+    ],
+    "free": null,
+    "local": false,
+    "experience": "beginner",
+    "pricing": "Check current plans",
+    "advantages": [
+      "Fits writing, coding workflows",
+      "Purpose-built interface"
+    ],
+    "limitations": [
+      "Review output and permissions",
+      "Cloud service; review privacy and plan limits"
+    ],
+    "sources": [
+      "https://gemini.google/overview/"
+    ],
+    "lastVerified": "2026-12-26",
+    "speedEvidence": null,
+    "qualityEvidence": null
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity",
+    "kind": "Research assistant / agent platform",
+    "url": "https://www.perplexity.ai/",
+    "description": "Research-oriented answers with source links; agent features depend on plan.",
+    "categories": [
+      "Academic research",
+      "Business",
+      "Education"
+    ],
+    "features": [
+      "research",
+      "sources",
+      "analysis",
+      "learning"
+    ],
+    "free": null,
+    "local": false,
+    "experience": "beginner",
+    "pricing": "Check current plans",
+    "advantages": [
+      "Fits research, sources workflows",
+      "Purpose-built interface"
+    ],
+    "limitations": [
+      "Review output and permissions",
+      "Cloud service; review privacy and plan limits"
+    ],
+    "sources": [
+      "https://www.perplexity.ai/help-center/en/articles/10352155-what-is-perplexity"
+    ],
+    "lastVerified": "2026-12-26",
+    "speedEvidence": null,
+    "qualityEvidence": null
+  },
+  {
+    "id": "copilot",
+    "name": "GitHub Copilot",
+    "kind": "Coding assistant / agent",
+    "url": "https://github.com/features/copilot",
+    "description": "Coding assistance and agent workflows in development tools.",
+    "categories": [
+      "Coding",
+      "Website development",
+      "Automation"
+    ],
+    "features": [
+      "coding",
+      "ide",
+      "tests",
+      "code review"
+    ],
+    "free": null,
+    "local": false,
+    "experience": "intermediate",
+    "pricing": "Check current plans",
+    "advantages": [
+      "Fits coding, ide workflows",
+      "Purpose-built interface"
+    ],
+    "limitations": [
+      "Review output and permissions",
+      "Cloud service; review privacy and plan limits"
+    ],
+    "sources": [
+      "https://github.com/features/copilot"
+    ],
+    "lastVerified": "2026-12-26",
+    "speedEvidence": null,
+    "qualityEvidence": null
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor",
+    "kind": "AI coding environment / agent",
+    "url": "https://cursor.com/",
+    "description": "Codebase-oriented development and coding agents.",
+    "categories": [
+      "Coding",
+      "Website development"
+    ],
+    "features": [
+      "coding",
+      "ide",
+      "tests",
+      "code review"
+    ],
+    "free": null,
+    "local": false,
+    "experience": "intermediate",
+    "pricing": "Check current plans",
+    "advantages": [
+      "Fits coding, ide workflows",
+      "Purpose-built interface"
+    ],
+    "limitations": [
+      "Review output and permissions",
+      "Cloud service; review privacy and plan limits"
+    ],
+    "sources": [
+      "https://cursor.com/"
+    ],
+    "lastVerified": "2026-12-26",
+    "speedEvidence": null,
+    "qualityEvidence": null
+  },
+  {
+    "id": "midjourney",
+    "name": "Midjourney",
+    "kind": "Generative media tool",
+    "url": "https://www.midjourney.com/",
+    "description": "Image and video generation for visual exploration.",
+    "categories": [
+      "Image generation",
+      "Video generation",
+      "UI/UX design",
+      "Marketing"
+    ],
+    "features": [
+      "images",
+      "video",
+      "visual concepts"
+    ],
+    "free": null,
+    "local": false,
+    "experience": "beginner",
+    "pricing": "Check current plans",
+    "advantages": [
+      "Fits images, video workflows",
+      "Purpose-built interface"
+    ],
+    "limitations": [
+      "Review output and permissions",
+      "Cloud service; review privacy and plan limits"
+    ],
+    "sources": [
+      "https://www.midjourney.com/"
+    ],
+    "lastVerified": "2026-12-26",
+    "speedEvidence": null,
+    "qualityEvidence": null
+  },
+  {
+    "id": "firefly",
+    "name": "Adobe Firefly",
+    "kind": "Generative media tool",
+    "url": "https://www.adobe.com/products/firefly.html",
+    "description": "Generating and editing visual media in Adobe workflows.",
+    "categories": [
+      "Image generation",
+      "Video generation",
+      "UI/UX design",
+      "Marketing"
+    ],
+    "features": [
+      "images",
+      "video",
+      "image editing"
+    ],
+    "free": true,
+    "local": false,
+    "experience": "beginner",
+    "pricing": "Free/local option; paid services may apply",
+    "advantages": [
+      "Fits images, video workflows",
+      "Purpose-built interface"
+    ],
+    "limitations": [
+      "Review output and permissions",
+      "Cloud service; review privacy and plan limits"
+    ],
+    "sources": [
+      "https://www.adobe.com/products/firefly.html"
+    ],
+    "lastVerified": "2026-12-26",
+    "speedEvidence": null,
+    "qualityEvidence": null
+  },
+  {
+    "id": "runway",
+    "name": "Runway",
+    "kind": "Generative media platform",
+    "url": "https://runway.com/",
+    "description": "Generate and work with video and creative media.",
+    "categories": [
+      "Video generation",
+      "Image generation",
+      "Marketing"
+    ],
+    "features": [
+      "video",
+      "images",
+      "visual concepts"
+    ],
+    "free": null,
+    "local": false,
+    "experience": "intermediate",
+    "pricing": "Check current plans",
+    "advantages": [
+      "Fits video, images workflows",
+      "Purpose-built interface"
+    ],
+    "limitations": [
+      "Review output and permissions",
+      "Cloud service; review privacy and plan limits"
+    ],
+    "sources": [
+      "https://runway.com/"
+    ],
+    "lastVerified": "2026-12-26",
+    "speedEvidence": null,
+    "qualityEvidence": null
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "kind": "Voice tool / voice-agent platform",
+    "url": "https://elevenlabs.io/",
+    "description": "Speech generation, transcription, dubbing, and voice workflows.",
+    "categories": [
+      "Video generation",
+      "Content writing",
+      "Automation",
+      "Education"
+    ],
+    "features": [
+      "voice",
+      "audio",
+      "transcription",
+      "dubbing"
+    ],
+    "free": true,
+    "local": false,
+    "experience": "beginner",
+    "pricing": "Free/local option; paid services may apply",
+    "advantages": [
+      "Fits voice, audio workflows",
+      "Purpose-built interface"
+    ],
+    "limitations": [
+      "Review output and permissions",
+      "Cloud service; review privacy and plan limits"
+    ],
+    "sources": [
+      "https://elevenlabs.io/"
+    ],
+    "lastVerified": "2026-12-26",
+    "speedEvidence": null,
+    "qualityEvidence": null
+  },
+  {
+    "id": "zapier",
+    "name": "Zapier",
+    "kind": "Automation platform",
+    "url": "https://zapier.com/ai",
+    "description": "Connect applications and automate workflows with optional AI steps.",
+    "categories": [
+      "Automation",
+      "Business",
+      "Marketing"
+    ],
+    "features": [
+      "automation",
+      "integrations",
+      "workflow",
+      "no code"
+    ],
+    "free": null,
+    "local": false,
+    "experience": "beginner",
+    "pricing": "Check current plans",
+    "advantages": [
+      "Fits automation, integrations workflows",
+      "Purpose-built interface"
+    ],
+    "limitations": [
+      "Review output and permissions",
+      "Cloud service; review privacy and plan limits"
+    ],
+    "sources": [
+      "https://zapier.com/ai"
+    ],
+    "lastVerified": "2026-12-26",
+    "speedEvidence": null,
+    "qualityEvidence": null
+  },
+  {
+    "id": "n8n",
+    "name": "n8n",
+    "kind": "Automation platform",
+    "url": "https://n8n.io/",
+    "description": "Workflow automation with cloud and self-hosted options.",
+    "categories": [
+      "Automation",
+      "Business",
+      "Data analysis"
+    ],
+    "features": [
+      "automation",
+      "integrations",
+      "workflow",
+      "self hosted"
+    ],
+    "free": true,
+    "local": true,
+    "experience": "intermediate",
+    "pricing": "Free/local option; paid services may apply",
+    "advantages": [
+      "Fits automation, integrations workflows",
+      "Local/self-hosted option"
+    ],
+    "limitations": [
+      "Review output and permissions",
+      "Hardware, model licensing, and outbound integrations need review"
+    ],
+    "sources": [
+      "https://n8n.io/pricing/"
+    ],
+    "lastVerified": "2026-12-26",
+    "speedEvidence": null,
+    "qualityEvidence": null
+  },
+  {
+    "id": "ollama",
+    "name": "Ollama",
+    "kind": "Model runtime (not a model)",
+    "url": "https://ollama.com/",
+    "description": "Run supported model weights locally; cloud options also exist.",
+    "categories": [
+      "Coding",
+      "Content writing",
+      "Education",
+      "Data analysis",
+      "Custom"
+    ],
+    "features": [
+      "local models",
+      "self hosted",
+      "coding",
+      "writing",
+      "analysis"
+    ],
+    "free": true,
+    "local": true,
+    "experience": "intermediate",
+    "pricing": "Free/local option; paid services may apply",
+    "advantages": [
+      "Fits local models, self hosted workflows",
+      "Local/self-hosted option"
+    ],
+    "limitations": [
+      "Review output and permissions",
+      "Hardware, model licensing, and outbound integrations need review"
+    ],
+    "sources": [
+      "https://ollama.com/"
+    ],
+    "lastVerified": "2026-12-26",
+    "speedEvidence": null,
+    "qualityEvidence": null
+  }
+]

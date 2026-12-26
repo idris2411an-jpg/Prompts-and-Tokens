@@ -1,0 +1,47 @@
+{
+  "mode": "memory",
+  "tests": [
+    {
+      "name": "Dashboard starts with zero activity",
+      "status": "passed"
+    },
+    {
+      "name": "Generation, alternatives, save and favorite",
+      "status": "passed"
+    },
+    {
+      "name": "Comparison, rubric, diff, local-only trial guard",
+      "status": "passed"
+    },
+    {
+      "name": "Token inspection, cost, education and optimization",
+      "status": "passed"
+    },
+    {
+      "name": "Agent recommendation and side-by-side selection",
+      "status": "passed"
+    },
+    {
+      "name": "Templates, favorites, saved library and history",
+      "status": "passed"
+    },
+    {
+      "name": "Theme and persisted preferences",
+      "status": "passed"
+    },
+    {
+      "name": "Wording check, resume task profile and zero local API charges",
+      "status": "passed"
+    },
+    {
+      "name": "All nine mobile pages fit 390px viewport",
+      "status": "passed"
+    },
+    {
+      "name": "No uncaught browser errors",
+      "status": "passed"
+    }
+  ],
+  "uncaughtBrowserErrors": [],
+  "note": "Memory mode bridges fetch to actual local HTTP/SQLite server; native navigation, CSP, clipboard are not tested by that mode. No paid calls."
+}

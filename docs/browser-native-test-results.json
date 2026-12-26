@@ -1,0 +1,12 @@
+{
+  "mode": "native",
+  "tests": [
+    {
+      "name": "Interrupted test sequence",
+      "status": "failed",
+      "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:3212/\nCall log:\n  - navigating to \"http://127.0.0.1:3212/\", waiting until \"domcontentloaded\"\n"
+    }
+  ],
+  "uncaughtBrowserErrors": [],
+  "note": "Memory mode bridges fetch to actual local HTTP/SQLite server; native navigation, CSP, clipboard are not tested by that mode. No paid calls."
+}

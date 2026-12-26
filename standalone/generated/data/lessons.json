@@ -1,0 +1,42 @@
+[
+    {
+        "title": "What is a token?",
+        "body": "Tokens are units processed by a language model: whole words, word parts, punctuation, or byte fragments. A token is not necessarily a meaningful word. Spaces and capitalization can affect boundaries.",
+        "exercise": "Try the same sentence with punctuation and extra spaces."
+    },
+    {
+        "title": "How tokenization works",
+        "body": "A tokenizer maps text to numeric IDs using a vocabulary and segmentation rules. Byte-pair encoding is one common method. Models process IDs and generate more IDs, which decode into text.",
+        "exercise": "Inspect token IDs. Some tokens split a Unicode character; decoding the complete sequence reconstructs the text."
+    },
+    {
+        "title": "Words, characters, and languages",
+        "body": "Words and tokens are different units. This app counts Unicode code points as characters and uses Intl.Segmenter for word boundaries. Counts vary by language, script, punctuation, and encoding. English shortcuts are not universal.",
+        "exercise": "Compare English, Hindi, Japanese, and emoji. Approximate segments are illustrative, not model tokens."
+    },
+    {
+        "title": "Input and output",
+        "body": "Input includes instructions, history, and supplied context. Output includes generated tokens. Some reasoning models bill internal reasoning tokens as output. Visible response text alone does not show full usage.",
+        "exercise": "Use provider-reported usage after a live run. Plain-text counts exclude role markers, attachments, tool definitions, and reasoning."
+    },
+    {
+        "title": "Context windows and limits",
+        "body": "A context window limits the information processed in one request. History, instructions, user text, and room for output compete for that budget. Maximum output is a separate limit.",
+        "exercise": "Reserve output space and a formatting allowance. The meter does not inspect an external conversation."
+    },
+    {
+        "title": "Pricing and consumption",
+        "body": "Text APIs often separate input and output rates per million tokens. Caching, images, audio, tools, reasoning, long-context tiers, and special processing modes can change charges. Subscriptions are not API prices.",
+        "exercise": "The calculator uses dated Standard text rates. Unknown prices remain unknown, never zero. Volume projections are not invoices."
+    },
+    {
+        "title": "Optimize without losing meaning",
+        "body": "Remove duplicate instructions and irrelevant context. Keep the objective, source restrictions, output format, and essential examples. Shorter is not automatically better.",
+        "exercise": "Use the optimizer, review every change, then test representative cases. Count reductions are not measured billing savings."
+    },
+    {
+        "title": "Measure and iterate",
+        "body": "Structural checks can reveal missing instructions but cannot predict truth, safety, or task success. Human review and representative tests remain necessary.",
+        "exercise": "Compare prompts on the same model and settings and define success beforehand. One trial is not a statistical benchmark."
+    }
+]

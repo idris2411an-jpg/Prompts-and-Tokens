@@ -1,0 +1,1 @@
+v1.1.0: shared TypeScript compilation (strict runtime config) and node --check public/app.js passed on Node 22.16.0. Full Next/Prisma build and lint not re-run.

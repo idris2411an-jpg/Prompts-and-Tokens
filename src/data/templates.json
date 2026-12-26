@@ -1,0 +1,266 @@
+[
+  {
+    "id": "code-review",
+    "title": "Evidence-based code review",
+    "category": "Coding",
+    "description": "Prioritize bugs with precise evidence.",
+    "content": "Review [code] in [language] against [requirements]. Act as a senior engineer. Separate correctness, security, performance, and maintainability findings. Cite a line or function for each issue, explain a failure scenario, and propose a minimal patch with a regression test. Do not claim to run code. Return a prioritized findings table, then a patch. State the limits of the review.",
+    "tags": [
+      "code",
+      "review"
+    ]
+  },
+  {
+    "id": "debug",
+    "title": "Reproducible bug investigation",
+    "category": "Coding",
+    "description": "Turn symptoms into testable hypotheses.",
+    "content": "Investigate [observed behavior]. Expected result: [expected]. Environment: [versions]. Evidence: [logs and code]. Separate confirmed facts from hypotheses. Rank plausible causes and design a minimal reproduction. For each diagnostic step, state what observation would confirm or reject the hypothesis. Suggest the smallest fix and a regression test. Never claim a test passed unless it was executed.",
+    "tags": [
+      "debug",
+      "tests"
+    ]
+  },
+  {
+    "id": "api",
+    "title": "API contract designer",
+    "category": "Coding",
+    "description": "Design predictable endpoints and errors.",
+    "content": "Design an API for [use case] used by [clients]. Constraints: [stack, authentication, throughput]. Specify resource boundaries, schemas, pagination, idempotency, authorization, and error codes. Include a valid and invalid request for each endpoint. Identify sensitive data and minimize its exposure. End with integration tests and unresolved decisions.",
+    "tags": [
+      "api",
+      "backend"
+    ]
+  },
+  {
+    "id": "restaurant",
+    "title": "Restaurant website brief",
+    "category": "Website development",
+    "description": "A useful specification without invented details.",
+    "content": "Act as a product designer and frontend engineer. Plan a responsive website for [restaurant] serving [audience] in [location]. Goals: help people explore the menu and book a table. Include home, menu, about, contact, and reservation flows. Use placeholders for unknown opening hours, prices, images, and reviews. Specify accessible navigation, mobile layouts, form states, content structure, and acceptance tests. Return a sitemap and page specifications.",
+    "tags": [
+      "website",
+      "restaurant"
+    ]
+  },
+  {
+    "id": "landing",
+    "title": "Conversion-focused landing page",
+    "category": "Website development",
+    "description": "Connect a user problem to one clear action.",
+    "content": "Design a landing page for [product] that helps [audience] accomplish [job]. Primary action: [CTA]. Supported claims: [evidence]. Create a content hierarchy, wireframe outline, component specifications, and responsive behavior. Include loading, empty, error, and success states. Do not invent customer logos, testimonials, metrics, or guarantees. Explain how to measure conversion without intrusive tracking.",
+    "tags": [
+      "landing",
+      "design"
+    ]
+  },
+  {
+    "id": "art",
+    "title": "Art direction brief",
+    "category": "Image generation",
+    "description": "Specify composition, lighting, and exclusions.",
+    "content": "Create an image of [subject] for [purpose]. Composition: [framing and focal point]. Environment: [setting]. Lighting: [direction and quality]. Palette and materials: [details]. Style: [descriptive visual qualities]. Aspect ratio: [ratio]. Keep [required elements] and exclude [unwanted elements]. Do not add text, logos, or watermarks unless requested. Prioritize visual coherence over unrelated detail.",
+    "tags": [
+      "image",
+      "art"
+    ]
+  },
+  {
+    "id": "product-images",
+    "title": "Product image system",
+    "category": "Image generation",
+    "description": "Plan a consistent three-image series.",
+    "content": "Develop product visuals for [product] using [reference]. Preserve the actual shape, color, and markings. Plan three scenes: clean hero, in-use context, and material detail. Keep lighting, palette, and scale consistent. Specify background, shadows, camera angle, and space for layout. Identify missing information rather than inventing product features. Return a base prompt and three scene variations.",
+    "tags": [
+      "product",
+      "image"
+    ]
+  },
+  {
+    "id": "storyboard",
+    "title": "Short-film storyboard",
+    "category": "Video generation",
+    "description": "Make timing and continuity explicit.",
+    "content": "Develop a [duration]-second storyboard about [idea] for [audience]. For each shot specify duration, framing, action, camera movement, environment, lighting, audio intent, and transition. Maintain character and prop continuity. Ensure timings sum to the total. Identify assets requiring permission. Return a shot table and a generation prompt per shot.",
+    "tags": [
+      "video",
+      "storyboard"
+    ]
+  },
+  {
+    "id": "article",
+    "title": "Evidence-led article",
+    "category": "Content writing",
+    "description": "Write from sources, not invented authority.",
+    "content": "Write about [topic] for [audience] using only [sources]. Purpose: [reader outcome]. Length: [target]. Tone: [tone]. Start with a useful claim, explain it with evidence, address a limitation, and close with practical steps. Cite sources where available. Mark unsupported points for verification. Return a headline, outline, draft, and fact-check checklist.",
+    "tags": [
+      "writing",
+      "article"
+    ]
+  },
+  {
+    "id": "edit",
+    "title": "Preserve-the-voice editor",
+    "category": "Content writing",
+    "description": "Improve clarity without changing the argument.",
+    "content": "Edit [text] for clarity, flow, and concision while preserving meaning and voice. Audience: [audience]. Keep facts, quotations, citations, and technical terms unchanged unless a correction is justified. Remove repetition and unnecessary qualifiers. Return the revised text, an explanation of substantive edits, and unresolved ambiguities.",
+    "tags": [
+      "editing",
+      "clarity"
+    ]
+  },
+  {
+    "id": "research",
+    "title": "Source-grounded synthesis",
+    "category": "Academic research",
+    "description": "Distinguish agreement, conflict, and uncertainty.",
+    "content": "Synthesize [research question] from the supplied sources. Extract each study's population, method, findings, and limitations. Distinguish correlation from causation. Identify agreement, contradiction, and gaps without forcing consensus. Cite exact sources and do not invent references. Return an evidence table, narrative synthesis, and future research questions.",
+    "tags": [
+      "research",
+      "sources"
+    ]
+  },
+  {
+    "id": "proposal",
+    "title": "Research proposal scaffold",
+    "category": "Academic research",
+    "description": "Make a testable study from an idea.",
+    "content": "Develop a proposal on [topic] within [resource constraints]. State a precise question, testable hypotheses, design, sampling, measurements, analysis, ethical risks, and limitations. Explain what findings would count against the hypothesis. Separate assumptions from evidence. Do not invent a literature review. Return a structured proposal and sources to locate.",
+    "tags": [
+      "research",
+      "hypothesis"
+    ]
+  },
+  {
+    "id": "campaign",
+    "title": "Campaign experiment planner",
+    "category": "Marketing",
+    "description": "Treat a campaign as a hypothesis.",
+    "content": "Plan a campaign for [offer] aimed at [audience] with [budget and timeline]. Use only [verified differentiators]. Define message, channels, creative variants, primary metric, guardrail metrics, and stop rules. Separate assumptions from evidence. Include an experiment that could falsify the main hypothesis. Avoid fabricated market sizes and expected returns.",
+    "tags": [
+      "marketing",
+      "experiment"
+    ]
+  },
+  {
+    "id": "email",
+    "title": "Useful email sequence",
+    "category": "Marketing",
+    "description": "Give each message one useful purpose.",
+    "content": "Create a [number]-email sequence for [audience] about [offer]. Address one problem, deliver a useful insight, and include one clear call to action per email. Tone: [tone]. Use only these claims: [facts]. Do not invent urgency, scarcity, results, or testimonials. Return subject, preview, body, and purpose for each email, with a respectful opt-out line.",
+    "tags": [
+      "email",
+      "copy"
+    ]
+  },
+  {
+    "id": "decision",
+    "title": "Decision memo",
+    "category": "Business",
+    "description": "Compare choices and expose assumptions.",
+    "content": "Write a memo on [decision] using [facts and constraints]. State the decision, options including doing nothing, criteria, tradeoffs, dependencies, and reversible versus irreversible risks. Compare options consistently. Recommend an option with confidence and evidence that could change it. Do not invent costs. End with an owner, milestone, and open questions.",
+    "tags": [
+      "business",
+      "strategy"
+    ]
+  },
+  {
+    "id": "meeting",
+    "title": "Meeting into actions",
+    "category": "Business",
+    "description": "Extract commitments without inventing owners.",
+    "content": "Summarize [transcript] into decisions, actions, unresolved questions, and background. Include owners and due dates only when stated; otherwise mark unspecified. Preserve disagreement that affects the outcome. Return a concise summary and action table with supporting quotes or timestamps where available.",
+    "tags": [
+      "meeting",
+      "operations"
+    ]
+  },
+  {
+    "id": "analysis",
+    "title": "Analysis before conclusions",
+    "category": "Data analysis",
+    "description": "Check the data before interpreting patterns.",
+    "content": "Analyze [dataset] to answer [question]. First inspect schema, missingness, duplicates, units, time coverage, and sampling limits. Propose reproducible transformations and descriptive statistics. Explain each visualization. Distinguish observed patterns from causation. Do not invent data or claim unexecuted code ran. Return an analysis plan, code, interpretation, and checks.",
+    "tags": [
+      "data",
+      "statistics"
+    ]
+  },
+  {
+    "id": "sql",
+    "title": "Safe SQL analyst",
+    "category": "Data analysis",
+    "description": "Get grain, joins, and denominators right.",
+    "content": "Write read-only SQL for [question] using [schema] in [dialect]. Define grain, joins, filters, date boundaries, null handling, and denominator before writing the query. Avoid SELECT * and unintended row multiplication. Return SQL, an explanation, and small tests with expected results. Flag ambiguous business definitions.",
+    "tags": [
+      "sql",
+      "analytics"
+    ]
+  },
+  {
+    "id": "tutor",
+    "title": "Socratic tutor",
+    "category": "Education",
+    "description": "Guide understanding one step at a time.",
+    "content": "Teach [concept] at [level]. Begin with one diagnostic question. Adapt an explanation and concrete example to the answer. Ask the learner to apply the idea before adding detail. Correct misconceptions respectfully. Distinguish intuition from formal definitions. End with a practice task and answer-checking method. Let the learner try before solving.",
+    "tags": [
+      "learning",
+      "tutor"
+    ]
+  },
+  {
+    "id": "lesson",
+    "title": "Inclusive lesson planner",
+    "category": "Education",
+    "description": "Align objectives, activities, and assessment.",
+    "content": "Plan a [duration]-minute lesson on [topic] for [learners]. Objectives: [objectives]. Prior knowledge: [context]. Include an opening, explanation, guided practice, independent work, and exit check. Provide accessibility adaptations and misconceptions. Align assessments with objectives. Return a timed plan and teaching materials.",
+    "tags": [
+      "teaching",
+      "lesson"
+    ]
+  },
+  {
+    "id": "audit",
+    "title": "Accessible interface audit",
+    "category": "UI/UX design",
+    "description": "Separate visible issues from untested checks.",
+    "content": "Audit [interface] for [user task]. Evaluate hierarchy, navigation, affordances, form feedback, keyboard access, focus, labels, contrast, and responsive behavior. Separate observed issues from checks requiring a live browser. For each finding provide evidence, impact, change, and verification. Do not claim standards compliance from screenshots.",
+    "tags": [
+      "design",
+      "accessibility"
+    ]
+  },
+  {
+    "id": "flow",
+    "title": "User flow specification",
+    "category": "UI/UX design",
+    "description": "Design the paths beyond the happy path.",
+    "content": "Design a flow for [goal] in [product] for [audience] under [constraints]. Map entry points, decisions, primary and alternate paths, errors, cancellation, and completion. Specify screen content and accessible interactions. Cover loading, empty, denied, failed, and successful states. Return a flow description, screen inventory, and tests.",
+    "tags": [
+      "ux",
+      "flow"
+    ]
+  },
+  {
+    "id": "automation",
+    "title": "Reliable automation blueprint",
+    "category": "Automation",
+    "description": "Plan approvals, retries, and recovery.",
+    "content": "Design automation for [process] across [systems]. Specify trigger, input schema, validation, transforms, credentials, actions, and outputs. Require human approval for irreversible or sensitive actions. Include idempotency, bounded retries, timeouts, secret-safe logs, and compensation. Return a workflow, test fixtures, and operating checklist.",
+    "tags": [
+      "automation",
+      "workflow"
+    ]
+  },
+  {
+    "id": "solve",
+    "title": "Structured problem solver",
+    "category": "Problem-solving",
+    "description": "Separate symptoms from causes and test a fix.",
+    "content": "Help solve [problem] under [constraints]. Restate the objective and success criteria. Separate facts, assumptions, and missing information. Propose explanations or options, compare tradeoffs, and recommend a small reversible experiment. Explain the rationale briefly. End with concrete next steps and checks that reveal whether the solution worked.",
+    "tags": [
+      "problem",
+      "decision"
+    ]
+  }
+]

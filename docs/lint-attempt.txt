@@ -1,0 +1,6 @@
+
+> prompts-and-tokens@1.0.0 lint
+> eslint src prisma
+
+sh: 1: eslint: not found
+Exit: 127

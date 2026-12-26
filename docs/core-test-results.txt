@@ -1,0 +1,180 @@
+
+> prompts-and-tokens@1.1.0 test
+> node --test tests/*.test.cjs
+
+TAP version 13
+# Subtest: 24 unique templates and 13 tools
+ok 1 - 24 unique templates and 13 tools
+  ---
+  duration_ms: 0.927194
+  type: 'test'
+  ...
+# Subtest: Unicode chunks reconstruct text without fake token IDs
+ok 2 - Unicode chunks reconstruct text without fake token IDs
+  ---
+  duration_ms: 11.823276
+  type: 'test'
+  ...
+# Subtest: Exact encoder branch uses supplied IDs (test double)
+ok 3 - Exact encoder branch uses supplied IDs (test double)
+  ---
+  duration_ms: 0.260651
+  type: 'test'
+  ...
+# Subtest: cost arithmetic and unknown rates
+ok 4 - cost arithmetic and unknown rates
+  ---
+  duration_ms: 0.384839
+  type: 'test'
+  ...
+# Subtest: generator preserves options and produces three distinct alternatives
+ok 5 - generator preserves options and produces three distinct alternatives
+  ---
+  duration_ms: 2.385146
+  type: 'test'
+  ...
+# Subtest: validation rejects empty inputs and wrong number of prompts
+ok 6 - validation rejects empty inputs and wrong number of prompts
+  ---
+  duration_ms: 0.158038
+  type: 'test'
+  ...
+# Subtest: optimization removes duplicates, merge retains conflicts
+ok 7 - optimization removes duplicates, merge retains conflicts
+  ---
+  duration_ms: 0.562005
+  type: 'test'
+  ...
+# Subtest: rubric deterministic, bounded, relevance N/A
+ok 8 - rubric deterministic, bounded, relevance N/A
+  ---
+  duration_ms: 5.838132
+  type: 'test'
+  ...
+# Subtest: recommendations enforce local/free filters and inspectable weights
+ok 9 - recommendations enforce local/free filters and inspectable weights
+  ---
+  duration_ms: 0.677418
+  type: 'test'
+  ...
+# (node:3208) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: fresh local workspace, generate, save, favorite, comparison, export and restore
+ok 10 - fresh local workspace, generate, save, favorite, comparison, export and restore
+  ---
+  duration_ms: 56.719637
+  type: 'test'
+  ...
+# Subtest: history disabled preserves aggregate counts without input text
+ok 11 - history disabled preserves aggregate counts without input text
+  ---
+  duration_ms: 4.100365
+  type: 'test'
+  ...
+# Subtest: host/origin, malformed import and local paid trial are rejected
+ok 12 - host/origin, malformed import and local paid trial are rejected
+  ---
+  duration_ms: 1.788469
+  type: 'test'
+  ...
+# Subtest: mock provider quote confirmation and replay protection
+ok 13 - mock provider quote confirmation and replay protection
+  ---
+  duration_ms: 1.881068
+  type: 'test'
+  ...
+# Subtest: provider rejection does not silently generate a local result
+ok 14 - provider rejection does not silently generate a local result
+  ---
+  duration_ms: 1.985445
+  type: 'test'
+  ...
+# Subtest: provider adapter parses actual usage from mock transport
+ok 15 - provider adapter parses actual usage from mock transport
+  ---
+  duration_ms: 0.331869
+  type: 'test'
+  ...
+# Subtest: native SQLite persistence and rollback
+ok 16 - native SQLite persistence and rollback
+  ---
+  duration_ms: 7.453236
+  type: 'test'
+  ...
+# Subtest: resume intent produces a career-specific prompt and correct objective
+ok 17 - resume intent produces a career-specific prompt and correct objective
+  ---
+  duration_ms: 3.640072
+  type: 'test'
+  ...
+# Subtest: common spelling corrections and task-specific profiles
+ok 18 - common spelling corrections and task-specific profiles
+  ---
+  duration_ms: 2.446559
+  type: 'test'
+  ...
+# Subtest: protected code, quoted strings, paths, and unknown words are not rewritten
+ok 19 - protected code, quoted strings, paths, and unknown words are not rewritten
+  ---
+  duration_ms: 0.81792
+  type: 'test'
+  ...
+# Subtest: all categories generate readable roles and retain supplied constraints
+ok 20 - all categories generate readable roles and retain supplied constraints
+  ---
+  duration_ms: 1.002418
+  type: 'test'
+  ...
+# Subtest: explicit category wins, variants differ, quick and token-efficient are shorter
+ok 21 - explicit category wins, variants differ, quick and token-efficient are shorter
+  ---
+  duration_ms: 11.549505
+  type: 'test'
+  ...
+# Subtest: shorten keeps code and repeated intentional indented lines; improve is idempotent
+ok 22 - shorten keeps code and repeated intentional indented lines; improve is idempotent
+  ---
+  duration_ms: 0.407322
+  type: 'test'
+  ...
+# Subtest: word-aware fallback avoids charging a separate chunk for ordinary spaces
+ok 23 - word-aware fallback avoids charging a separate chunk for ordinary spaces
+  ---
+  duration_ms: 1.295808
+  type: 'test'
+  ...
+# Subtest: fallback preserves Unicode graphemes, repeated whitespace and exact source text
+ok 24 - fallback preserves Unicode graphemes, repeated whitespace and exact source text
+  ---
+  duration_ms: 0.439
+  type: 'test'
+  ...
+# Subtest: server and browser fallback agree for mixed text
+ok 25 - server and browser fallback agree for mixed text
+  ---
+  duration_ms: 2.134048
+  type: 'test'
+  ...
+# (node:3209) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: production service ignores pre-existing API keys and disables live trials
+ok 26 - production service ignores pre-existing API keys and disables live trials
+  ---
+  duration_ms: 45.660199
+  type: 'test'
+  ...
+# Subtest: wording and cleanup routes return edits without storing private text
+ok 27 - wording and cleanup routes return edits without storing private text
+  ---
+  duration_ms: 1.992867
+  type: 'test'
+  ...
+1..27
+# tests 27
+# suites 0
+# pass 27
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 159.348336

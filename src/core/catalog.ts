@@ -1,0 +1,10 @@
+import m from '../data/models.json';
+import t from '../data/templates.json';
+import d from '../data/tools.json';
+import c from '../data/categories.json';
+import l from '../data/lessons.json';
+import type {Model,Template,Tool,Lesson,Settings,Options} from './types';
+export const models:Model[]=m,templates:Template[]=t,tools:Tool[]=d,categories:string[]=c,lessons:Lesson[]=l;
+export const defaultSettings:Settings={name:'',theme:'dark',language:'English',modelId:'gpt-4.1-mini',history:true,forceLocal:false,favorites:[]};
+export const modes=['Quick','Professional','Advanced','Token-efficient','Detailed','Custom'];
+export const defaultOptions:Options={idea:'',target:'General purpose',category:'Custom',purpose:'',audience:'',tone:'Clear and professional',format:'Markdown',complexity:'Balanced',length:'As needed',requirements:'',constraints:'',language:'English',mode:'Professional',alternatives:1};
